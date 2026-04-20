@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Planos de Casas Profesionales</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #34495e;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Planos de Casas Profesionales</h1>
+<p>Compra o diseña tu casa ideal</p>
+</header>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Planos</a>
+<a href="#">Servicios</a>
+<a href="#">Contacto</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Plano Casa Moderna</h2>
+<p>3 habitaciones</p>
+<p>2 baños</p>
+<p>Garaje</p>
+<p>Precio: 50€</p>
+</div>
+
+<div class="card">
+<h2>Plano Casa Pequeña</h2>
+<p>2 habitaciones</p>
+<p>1 baño</p>
+<p>60m²</p>
+<p>Precio: 30€</p>
+</div>
+
+<div class="card">
+<h2>Plano Casa Familiar</h2>
+<p>4 habitaciones</p>
+<p>2 baños</p>
+<p>Jardín</p>
+<p>Precio: 70€</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Planos de Casas</p>
+</footer>
+
+</body>
+</html>
